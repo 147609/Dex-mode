@@ -1,0 +1,16 @@
+# Gradle e build
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+local.properties
+.DS_Store
+
+# Chaves de assinatura: nunca versionar
+*.jks
+*.keystore
