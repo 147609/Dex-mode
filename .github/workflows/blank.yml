@@ -16,5 +16,5 @@ jobs:
           distribution: 'temurin'
       - run: chmod +x gradlew
       - name: Build APKs
-        run: ./gradlew assembleDebug
+        run: gradlew assembleDebug
         
