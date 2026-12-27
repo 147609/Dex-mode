@@ -4,7 +4,7 @@ Projeto Android com três APKs, gerados por um único código-fonte:
 
 | Variante | Application ID | Para quem |
 |---|---|---|
-| `generic` | `com.exemplo.bancada.generic` | Qualquer aparelho com Android 11 ou superior |
+| `universal` | `com.exemplo.bancada.universal` | Qualquer aparelho com Android 11 ou superior |
 | `a32` | `com.exemplo.bancada.a32` | Galaxy A32 4G e 5G |
 | `a05` | `com.exemplo.bancada.a05` | Galaxy A05, A05s e A05 Core |
 
@@ -14,7 +14,7 @@ As três variantes podem ser instaladas no mesmo aparelho ao mesmo tempo, porque
 
 ```
 app/src/main/        código e recursos comuns às três variantes
-app/src/generic/     DeviceConfig.kt da variante genérica
+app/src/universal/   DeviceConfig.kt da variante universal
 app/src/a32/         DeviceConfig.kt do Galaxy A32
 app/src/a05/         DeviceConfig.kt do Galaxy A05
 .github/workflows/   build automático no GitHub Actions
@@ -55,7 +55,7 @@ git push origin v0.1.0
 Com o Android Studio instalado, abra a pasta do projeto e escolha a variante em **Build Variants**. Ou pelo terminal, depois de rodar `gradle wrapper --gradle-version 8.9` uma vez:
 
 ```
-./gradlew assembleGenericDebug assembleA32Debug assembleA05Debug
+./gradlew assembleUniversalDebug assembleA32Debug assembleA05Debug
 ```
 
 ## Status
